@@ -15,7 +15,9 @@ Zhichao Hu<sup>1,†</sup> &nbsp; Yuhong Liu<sup>1</sup> &nbsp; Richeng Xuan<sup
 
 <sup>*</sup>Equal Contribution &nbsp;&nbsp; <sup>†</sup>Project Lead &nbsp;&nbsp; <sup>§</sup>Corresponding Author
 
-[ICLR 2027 Paper](https://arxiv.org/abs/2609.00646) · [Code](https://github.com/Tencent-Hunyuan/DramaChain_Bench) · [Project page](https://dramachain-bench.github.io/)
+**ICLR 2027**
+
+[Paper — arXiv](https://arxiv.org/abs/2609.00646) · [Code](https://github.com/Tencent-Hunyuan/DramaChain_Bench) · [Project page](https://dramachain-bench.github.io/)
 
 </div>
 
