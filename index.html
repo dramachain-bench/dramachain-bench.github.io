@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DramaChain Bench: An End-to-End Benchmark for Short-Drama Generation</title>
-<meta name="description" content="The first short-drama benchmark that evaluates every stage of the complete production chain: storyboard, keyframes, shot video and the finished drama.">
+<title>DramaChain Bench: An End-to-End Benchmark for Short-Drama Generation · ICLR 2027</title>
+<meta name="description" content="DramaChain Bench (ICLR 2027) evaluates short-drama generation from storyboards to finished episodes. Explore the leaderboard, open-source code and 20 benchmark scripts.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F6FB2'/%3E%3Cpath d='M9 9h5.5a7 7 0 0 1 0 14H9z' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,8 +36,7 @@ img{max-width:100%;height:auto;display:block}
 
 /* ── masthead ─────────────────────────────────────────────────────────── */
 .masthead{padding:84px 0 46px;text-align:center;border-bottom:1px solid var(--line)}
-.eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--muted)}
+.venue{margin-bottom:14px;font-size:14px;font-weight:600;color:var(--accent)}
 h1{font-family:var(--serif);font-size:54px;font-weight:600;letter-spacing:-.024em;
   line-height:1.06;margin:0}
 .subtitle{font-family:var(--serif);font-size:23px;font-weight:400;line-height:1.42;
@@ -57,7 +56,6 @@ h1{font-family:var(--serif);font-size:54px;font-weight:600;letter-spacing:-.024e
   box-shadow .16s,transform .16s}
 .btn:hover{border-color:var(--accent);color:var(--accent);text-decoration:none;
   transform:translateY(-1px);box-shadow:0 2px 10px rgba(31,111,178,.10)}
-.btn[aria-disabled="true"]{opacity:.5;pointer-events:none}
 .btn.lang{font-family:var(--sans);cursor:pointer}
 @media (max-width:720px){
   .masthead{padding:56px 0 36px}
@@ -459,6 +457,7 @@ footer{border-top:1px solid var(--line);padding:30px 0 56px;font-size:12.5px;
 
 <header class="masthead">
   <div class="wrap">
+    <div class="venue"><span data-l="en">Accepted at ICLR 2027</span><span data-l="zh">已被 ICLR 2027 录用</span></div>
     <h1>DramaChain Bench</h1>
     <div class="subtitle"><span data-l="en">An End-to-End Benchmark for Short-Drama Generation</span><span data-l="zh">面向短剧生成的全链路评测基准</span></div>
     <div class="tagline"><span data-l="en">From Production Pipeline and Annotation System to Validated Automated Evaluation</span><span data-l="zh">从生产链路、标注系统到经过验证的自动化评测</span></div>
@@ -480,10 +479,10 @@ footer{border-top:1px solid var(--line);padding:30px 0 56px;font-size:12.5px;
 
     <div class="btnrow">
       <a class="btn" href="https://arxiv.org/abs/2609.00646"><span data-l="en">Paper — arXiv</span><span data-l="zh">论文 · arXiv</span></a>
+      <a class="btn" href="https://github.com/Tencent-Hunyuan/DramaChain_Bench"><span data-l="en">Code — GitHub</span><span data-l="zh">代码 · GitHub</span></a>
       <a class="btn" href="#leaderboard"><span data-l="en">Leaderboard</span><span data-l="zh">榜单</span></a>
       <a class="btn" href="#systems"><span data-l="en">Systems</span><span data-l="zh">系统</span></a>
       <a class="btn" href="#cases"><span data-l="en">Cases</span><span data-l="zh">样例</span></a>
-      <span class="btn" aria-disabled="true"><span data-l="en">Code — coming soon</span><span data-l="zh">代码 · 即将开放</span></span>
       <button class="btn lang" id="lang-btn" type="button"><span data-l="en">中文</span><span data-l="zh">English</span></button>
     </div>
   </div>
@@ -1041,8 +1040,10 @@ footer{border-top:1px solid var(--line);padding:30px 0 56px;font-size:12.5px;
 <section id="citation">
   <div class="wrap">
     <h2><span data-l="en">Release &amp; citation</span><span data-l="zh">开放与引用</span></h2>
-    <p data-l="en">The paper is on arXiv as <a href="https://arxiv.org/abs/2609.00646">arXiv:2609.00646</a> (<a href="https://arxiv.org/pdf/2609.00646">PDF</a>). DramaChain Bench supports extensible evaluation rather than static benchmarking: we will release all benchmark data, the judge models and the DramaChain Agent generation pipeline.</p>
-<p data-l="zh">论文已发布于 arXiv：<a href="https://arxiv.org/abs/2609.00646">arXiv:2609.00646</a>（<a href="https://arxiv.org/pdf/2609.00646">PDF</a>）。DramaChain Bench 支持可扩展的持续评测，而非一次性的静态基准：我们将开放全部基准数据、判分模型与 DramaChain Agent 生成管线。</p>
+    <p data-l="en">We’ve open-sourced the DramaChain Agent generation pipeline and evaluation framework on <a href="https://github.com/Tencent-Hunyuan/DramaChain_Bench">GitHub</a> and published the 20 scripts used in the benchmark. The repository does not include the annotation system, generated benchmark samples, human annotations, scores or model weights.</p>
+    <p data-l="zh">我们已在 <a href="https://github.com/Tencent-Hunyuan/DramaChain_Bench">GitHub</a> 开源 DramaChain Agent 生成管线和评测框架，并公开了评测所用的 20 部剧本。仓库不包含人工标注系统、生成的评测样本、人工标注结果、评分数据或模型权重。</p>
+    <p data-l="en">DramaChain Bench was accepted at <strong>ICLR 2027</strong>. The citation below refers to the preprint, <a href="https://arxiv.org/abs/2609.00646">arXiv:2609.00646</a> (<a href="https://arxiv.org/pdf/2609.00646">PDF</a>).</p>
+    <p data-l="zh">论文已被 <strong>ICLR 2027</strong> 录用。下方为预印本 <a href="https://arxiv.org/abs/2609.00646">arXiv:2609.00646</a>（<a href="https://arxiv.org/pdf/2609.00646">PDF</a>）的引用格式。</p>
 <pre>@article{shi2026dramachain,
   title         = {DramaChain Bench: An End-to-End Benchmark for Short-Drama Generation},
   author        = {Shi, Haoyuan and Chen, Mingtao and Jiang, Shuo and Chen, Ziyan and

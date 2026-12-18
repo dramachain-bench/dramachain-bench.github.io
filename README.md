@@ -6,6 +6,10 @@
 
 **From Production Pipeline and Annotation System to Validated Automated Evaluation**
 
+**Accepted at ICLR 2027**
+
+[Paper](https://arxiv.org/abs/2609.00646) · [Code](https://github.com/Tencent-Hunyuan/DramaChain_Bench) · [Project page](https://dramachain-bench.github.io/)
+
 Haoyuan Shi<sup>1,*</sup> &nbsp; Mingtao Chen<sup>1,*</sup> &nbsp; Shuo Jiang<sup>1</sup> &nbsp; Ziyan Chen<sup>1,2</sup><br>
 Xuyi Sheng<sup>3</sup> &nbsp; Yiming Liu<sup>1</sup> &nbsp; Ying Zhang<sup>1</sup> &nbsp; Miao Wang<sup>1,4</sup><br>
 Jianxiang Lu<sup>1</sup> &nbsp; Fanyang Lu<sup>1</sup> &nbsp; Songyuanyi Lu<sup>1</sup> &nbsp; Xiele Wu<sup>1</sup><br>
@@ -509,13 +513,15 @@ Boxes are drawn independently by the three annotators; colour distinguishes them
 
 ## Release
 
-The paper is on arXiv as [arXiv:2609.00646](https://arxiv.org/abs/2609.00646) ([PDF](https://arxiv.org/pdf/2609.00646)). DramaChain Bench supports extensible evaluation rather than static benchmarking: we will release all benchmark data, the judge models and the DramaChain Agent generation pipeline.
+We’ve open-sourced the DramaChain Agent generation pipeline and evaluation framework on [GitHub](https://github.com/Tencent-Hunyuan/DramaChain_Bench) and published the 20 scripts used in the benchmark. The repository does not include the annotation system, generated benchmark samples, human annotations, scores or model weights.
 
 ## Acknowledgements
 
 We would like to express our sincere thanks to Yunxin Li, Baotian Hu and Min Zhang (Shenzhen Loop Area Institute), Yong Xiang (Peking University), Fan Hong (Beijing Film Academy) and Fei Gao (Shenzhen University) for their support on this paper. We also greatly appreciate the professional advice on film and television production from Yekai Xu and Tianlun Huang (directors), Yanyi Li (screenwriter), Jiahou Huang (producer), Jiaxin Yuan (art director), Xiang Chen, Jiayu Li and Zichen Tang (cinematographers), Ningxuan Zhang (editor), and Shangheng Jiang (colourist). We further thank Huxin Peng and Liang Dong (Tencent) for their help with data procurement.
 
 ## Citation
+
+DramaChain Bench was accepted at **ICLR 2027**. The citation below refers to the preprint, [arXiv:2609.00646](https://arxiv.org/abs/2609.00646) ([PDF](https://arxiv.org/pdf/2609.00646)).
 
 ```bibtex
 @article{shi2026dramachain,
